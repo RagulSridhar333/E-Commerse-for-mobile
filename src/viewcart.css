@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+.head{
+    color: #273c75;
+    padding: 20px;
+}
+.cart-container{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    padding: 10px;
+    border: 2px solid #dcdde1;
+    row-gap: 10px;
+}
+.img-box{
+    height: 200px;
+    width: 200px;
+   
+}
+img{
+    height: 100%;
+    width: 100%;
+     border-radius: 5px; 
+}
+.details{
+    text-align: start;
+    padding: 20px;
+}
+.details h1{
+    font-weight: 700;
+    font-size: 25px;
+}
+.details h2{
+    margin-top: 14px;
+}
+.remove{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.remove button {
+    position: relative;
+}
+.remove button ion-icon{
+    position: absolute;
+   top: 10px;
+   left: 10px;
+}
+.remove button{
+    font-size: 15px;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+   background-color: #e84118;
+   color: #e7e7e7;
+    transition: background-color 0.3s ease;
+}
+.remove button:hover{
+    background-color: #af2202;
+}
+.total{
+    color:#2f3640;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+     border-bottom: 2px solid #dcdde1;
+}
+.total h1{
+    margin-top: 10px;
+
+}
+.order{
+    margin-top: 5px;
+    width: 200px;
+    padding: 15px;
+    font-size: 20px;
+    border-bottom: 2px solid #dcdde1;
+    background-color: #009432;
+    outline: none;
+    border: none;
+}
+.total button:hover{
+    background-color: #095327;
+}

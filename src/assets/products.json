@@ -1,0 +1,204 @@
+[
+  {
+    "id": 1,
+    "name": "Samsung Galaxy S24",
+    "brand": "Samsung",
+    "price": 79999,
+    "ram": "8GB",
+    "storage": "128GB",
+    "battery": "5000mAh",
+    "image": "https://images.unsplash.com/photo-1706372124814-417e2f0c3fe0?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8U2Ftc3VuZyUyMEdhbGF4eSUyMFMyNHxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 2,
+    "name": "iPhone 15 Pro Max",
+    "brand": "Apple",
+    "price": 139999,
+    "ram": "8GB",
+    "storage": "256GB",
+    "battery": "4300mAh",
+    "image": "https://images.unsplash.com/photo-1695639509828-d4260075e370?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGlQaG9uZSUyMDE1JTIwUHJvJTIwTWF4fGVufDB8fDB8fHww"
+  },
+  {
+    "id": 3,
+    "name": "OnePlus 12",
+    "brand": "OnePlus",
+    "price": 64999,
+    "ram": "12GB",
+    "storage": "256GB",
+    "battery": "5000mAh",
+    "image": "https://images.unsplash.com/photo-1605059744115-3342ca23922f?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fE9uZVBsdXN8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+    "id": 4,
+    "name": "Xiaomi 14 Pro",
+    "brand": "Xiaomi",
+    "price": 56999,
+    "ram": "12GB",
+    "storage": "256GB",
+    "battery": "4880mAh",
+  "image": "https://images.unsplash.com/photo-1706669923923-e8ff18cd3310?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 5,
+    "name": "Realme GT 6",
+    "brand": "Realme",
+    "price": 35999,
+    "ram": "8GB",
+    "storage": "128GB",
+    "battery": "5000mAh",
+   "image": "https://images.unsplash.com/photo-1723310181273-da4c41f7cb10?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8UmVhbG1lfGVufDB8fDB8fHww"
+  }
+  ,
+ {
+    "id": 6,
+    "name": "Google Pixel 8",
+    "brand": "Google",
+    "price": 75999,
+    "ram": "8GB",
+    "storage": "128GB",
+    "battery": "4575mAh",
+    "image": "https://images.unsplash.com/photo-1697355360151-2866de32ad4d?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8R29vZ2xlJTIwUGl4ZWwlMjA4fGVufDB8fDB8fHww"
+  },
+  {
+    "id": 7,
+    "name": "Motorola Edge 40",
+    "brand": "Motorola",
+    "price": 29999,
+    "ram": "8GB",
+    "storage": "128GB",
+    "battery": "4400mAh",
+    "image": "https://images.unsplash.com/photo-1649932542396-0a7838cd0596?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fE1vdG9yb2xhfGVufDB8fDB8fHww"
+  },
+  {
+    "id": 8,
+    "name": "Vivo X100 Pro",
+    "brand": "Vivo",
+    "price": 89999,
+    "ram": "12GB",
+    "storage": "256GB",
+    "battery": "5000mAh",
+    "image": "https://images.unsplash.com/photo-1746366782635-aabca81d2719?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fFZpdm98ZW58MHx8MHx8fDA%3D"
+  },
+  {
+    "id": 9,
+    "name": "iQOO 12",
+    "brand": "iQOO",
+    "price": 54999,
+    "ram": "12GB",
+    "storage": "256GB",
+    "battery": "5000mAh",
+    "image": "https://images.unsplash.com/photo-1628910935582-b47635769135?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGlRT08lMjBtb2JpbGV8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+    "id": 10,
+    "name": "Nothing Phone 2",
+    "brand": "Nothing",
+    "price": 44999,
+    "ram": "8GB",
+    "storage": "128GB",
+    "battery": "4700mAh",
+    "image": "https://images.unsplash.com/photo-1661962399580-80301d32d791?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Tm90aGluZyUyMHBob25lfGVufDB8fDB8fHww"
+  },
+  {
+    "id": 11,
+    "name": "Samsung Galaxy A55",
+    "brand": "Samsung",
+    "price": 31999,
+    "ram": "6GB",
+    "storage": "128GB",
+    "battery": "5000mAh",
+    "image": "https://images.unsplash.com/photo-1675452937281-24485562bd84?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8U2Ftc3VuZyUyMEdhbGF4eXxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 12,
+    "name": "Redmi Note 13 Pro+",
+    "brand": "Redmi",
+    "price": 29999,
+    "ram": "8GB",
+    "storage": "256GB",
+    "battery": "5100mAh",
+    "image": "https://images.unsplash.com/photo-1635434651542-bcd747240352?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 13,
+    "name": "Lava Agni 2",
+    "brand": "Lava",
+    "price": 21999,
+    "ram": "8GB",
+    "storage": "128GB",
+    "battery": "4700mAh",
+    "image": "https://images.unsplash.com/photo-1621330396173-e41b1cafd17f?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cGhvbmVzfGVufDB8fDB8fHww"
+  },
+  {
+    "id": 14,
+    "name": "Asus ROG Phone 7",
+    "brand": "Asus",
+    "price": 99999,
+    "ram": "16GB",
+    "storage": "512GB",
+    "battery": "6000mAh",
+    "image": "https://images.unsplash.com/photo-1732020883986-a251177053c4?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGFzdXMlMjBwaG9uZXxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 15,
+    "name": "Sony Xperia 1 V",
+    "brand": "Sony",
+    "price": 124999,
+    "ram": "12GB",
+    "storage": "256GB",
+    "battery": "5000mAh",
+    "image": "https://images.unsplash.com/photo-1695435478239-0828b8bfc8c1?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8c29ueSUyMHBob25lfGVufDB8fDB8fHww"
+  },
+  {
+    "id": 16,
+    "name": "Infinix Zero 30",
+    "brand": "Infinix",
+    "price": 18999,
+    "ram": "8GB",
+    "storage": "256GB",
+    "battery": "5000mAh",
+    "image": "https://images.unsplash.com/photo-1722888595092-71fbb8b25232?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aW5maW5peHxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 17,
+    "name": "Tecno Camon 30 Pro",
+    "brand": "Tecno",
+    "price": 22999,
+    "ram": "8GB",
+    "storage": "256GB",
+    "battery": "5000mAh",
+    "image": "https://images.unsplash.com/photo-1713990122367-1159d2f64eff?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8aW5maW5peHxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 18,
+    "name": "Poco X6 Pro",
+    "brand": "Poco",
+    "price": 26999,
+    "ram": "8GB",
+    "storage": "256GB",
+    "battery": "5000mAh",
+    "image": "https://images.unsplash.com/photo-1683507557764-ee6625d7ec0c?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cG9jb3xlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "id": 19,
+    "name": "Realme Narzo 70 Pro",
+    "brand": "Realme",
+    "price": 21999,
+    "ram": "8GB",
+    "storage": "128GB",
+    "battery": "5000mAh",
+    "image": "https://images.unsplash.com/photo-1628581878580-0f39a950ad1b?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 20,
+    "name": "Micromax IN Note 2",
+    "brand": "Micromax",
+    "price": 13999,
+    "ram": "6GB",
+    "storage": "128GB",
+    "battery": "5000mAh",
+    "image": "https://images.unsplash.com/photo-1731616103660-eb50daa4696d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDU4fHx8ZW58MHx8fHx8"
+    
+  }
+]
